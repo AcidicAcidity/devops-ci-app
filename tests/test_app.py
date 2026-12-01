@@ -27,3 +27,4 @@ def test_index(client) :
         "version": "1.1.0-aleksandrov",
         "status": "running",
     }
+#
