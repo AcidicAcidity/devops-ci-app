@@ -173,3 +173,4 @@ jobs:
       - name: Check through Nginx
         run: |
           curl -f http://${{ env.VM_HOST }}/health
+#
